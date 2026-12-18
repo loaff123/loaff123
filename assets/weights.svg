@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 224" width="960" height="224" role="img" aria-labelledby="title desc">
+  <title id="title">NetworKit, before and after pull request 1533</title>
+  <desc id="desc">A triangle with edges 0 to 1, 1 to 2, and 2 to 0. Before the fix, every imported weight is zero. After the fix the three weights are 0.25, 0.50, and 0.75, adding up to 1.50.</desc>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#7794b8" opacity=".22"/></pattern>
+    <linearGradient id="sky" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#101b31"/><stop offset=".48" stop-color="#122035"/><stop offset="1" stop-color="#13303e"/>
+    </linearGradient>
+    <g id="nodes" stroke="currentColor" stroke-width="2" fill="#102034">
+      <circle cx="0" cy="-64" r="17"/><circle cx="-81" cy="57" r="17"/><circle cx="81" cy="57" r="17"/>
+      <g fill="white" stroke="none" font-size="17" font-weight="bold" text-anchor="middle">
+        <text x="0" y="-58">0</text><text x="-81" y="63">1</text><text x="81" y="63">2</text>
+      </g>
+    </g>
+  </defs>
+  <rect width="960" height="224" rx="14" fill="url(#sky)"/>
+  <rect width="960" height="224" rx="14" fill="url(#dots)"/>
+  <path d="M480 26V198" stroke="#839eb5" opacity=".36"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g font-size="18" font-weight="bold" letter-spacing="2">
+      <text x="36" y="66" fill="#ffb494">BEFORE</text><text x="514" y="66" fill="#68e6c5">AFTER</text>
+    </g>
+    <g fill="#f6f9fe" font-size="54" font-weight="bold" letter-spacing="-1.6">
+      <text x="34" y="132">0.00</text><text x="512" y="132">1.50</text>
+    </g>
+    <g font-size="20" fill="#c3d2e6">
+      <text x="36" y="166">Total weight</text><text x="514" y="166">Total weight</text>
+    </g>
+    <g transform="translate(318 111)" color="#ffb494">
+      <path d="M0 -64L-81 57H81Z" fill="none" stroke="#ffb494" stroke-dasharray="5 7" stroke-width="2.5"/>
+      <use href="#nodes"/>
+      <g font-size="21" font-weight="bold" fill="#ffcfbd" text-anchor="middle">
+        <text x="-84" y="-3">0.00</text><text x="84" y="-3">0.00</text><text y="44">0.00</text>
+      </g>
+    </g>
+    <g transform="translate(796 111)" color="#62e7c6">
+      <path d="M0 -64L-81 57H81Z" fill="#46eac7" opacity=".07"/>
+      <g stroke="#62e7c6">
+        <path d="M0 -64L-81 57" stroke-width="3"/><path d="M-81 57H81" stroke-width="6"/><path d="M81 57L0 -64" stroke-width="9"/>
+      </g>
+      <use href="#nodes"/>
+      <g font-size="21" font-weight="bold" fill="#91f6dc" text-anchor="middle">
+        <text x="-84" y="-3">0.25</text><text x="84" y="-3">0.75</text><text y="44">0.50</text>
+      </g>
+    </g>
+  </g>
+</svg>
