@@ -1,6 +1,8 @@
 # Siyan Zhao
 
-I studied Commerce and Information Technology at the University of Melbourne. I like finding small examples that show exactly where software gives the wrong answer.
+I studied for a **Bachelor of Commerce** and a **Master of Information Technology** at the University of Melbourne.
+
+I like finding small examples that show exactly where software gives the wrong answer.
 
 **Six open-source projects have merged my fixes.** Each pull request includes regression tests.
 
@@ -31,7 +33,9 @@ I use AI coding tools in development and testing. The linked patches, test cases
 <details>
 <summary><strong>简体中文</strong></summary>
 
-我在墨尔本大学学习商科和信息技术。我喜欢用尽可能小的例子，找出程序在什么情况下会悄悄算错。六个开源项目合并了我提交的修复，每项都附有回归测试。
+我在墨尔本大学攻读**商学学士**和**信息技术硕士**学位。
+
+我喜欢用尽可能小的例子，找出程序在什么情况下会悄悄算错。六个开源项目合并了我提交的修复，每项都附有回归测试。
 
 ### 开源贡献
 
