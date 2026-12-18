@@ -28,7 +28,7 @@ In [NetworKit #1533](https://github.com/networkit/networkit/pull/1533), importin
 - **[BijectionLens](https://github.com/loaff123/bijectionlens)** checks whether two unordered lists of numbers can be paired one-to-one within a tolerance, even with repeated values. [Validation on 66,067 small graphs](https://github.com/loaff123/bijectionlens/blob/main/docs/validation.md)
 - **[CALIBRE 01](https://github.com/loaff123/calibre-01)** is an interactive mechanical chronograph built with Three.js. [Open the watch](https://loaff123.github.io/calibre-01/) and press **E** to separate its seven assemblies.
 
-I use AI coding tools in development and testing. The linked patches, test cases and examples show how to check the results.
+The linked patches, test cases and examples show how to check the results.
 
 <details>
 <summary><strong>简体中文</strong></summary>
@@ -53,6 +53,6 @@ I use AI coding tools in development and testing. The linked patches, test cases
 - [BijectionLens](https://github.com/loaff123/bijectionlens) 检查两组无序数值能否在给定容差内一一配对，并解释配对失败的原因。
 - [CALIBRE 01](https://loaff123.github.io/calibre-01/) 是一只用 Three.js 制作的交互式机械计时表。按 **E** 可以拆开七个组件，观察内部结构。
 
-我在开发和测试中使用 AI 编程工具。上面的代码改动、测试和示例都可以公开核对。
+上面的代码改动、测试和示例都可以公开核对。
 
 </details>
