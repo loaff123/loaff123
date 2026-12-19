@@ -1,5 +1,12 @@
 # Siyan Zhao
 
+> [!IMPORTANT]
+> **Here from one of my PRs?**
+>
+> I’m using **Astra 6.3** to contribute bug fixes to open-source projects. If you’d rather not review AI-assisted PRs, feel free to ignore mine. No reply needed.
+>
+> 我最近在用 **Astra 6.3** 帮开源项目修 bug，想为社区出点力。如果你不习惯这种 AI 辅助的 PR，直接忽略我的就好，不用特意回复。
+
 I studied for a **Bachelor of Commerce** and a **Master of Information Technology** at the University of Melbourne.
 
 I like finding small examples that show exactly where software gives the wrong answer.
