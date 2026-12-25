@@ -11,7 +11,7 @@ I studied for a **Bachelor of Commerce** and a **Master of Information Technolog
 
 I like finding small examples that show exactly where software gives the wrong answer.
 
-**Six open-source projects have merged my fixes.** Each pull request includes regression tests.
+As of 26 December 2026, [**145 of my pull requests**](https://github.com/search?q=is%3Apublic+is%3Apr+author%3Aloaff123+is%3Amerged+-user%3Aloaff123&type=pullrequests) have been merged across **80 public repositories** owned by others.
 
 ## Three edges, zero weight
 
@@ -23,6 +23,7 @@ In [NetworKit #1533](https://github.com/networkit/networkit/pull/1533), importin
 
 | Pull request | What changed |
 | --- | --- |
+| [pyecharts #2494](https://github.com/pyecharts/pyecharts/pull/2494) | A missing group in a box plot used to add two empty rows, shifting the next box to the wrong label. It now leaves just one empty row. |
 | [PyTables #1355](https://github.com/PyTables/PyTables/pull/1355) | Appending structured NumPy arrays now preserves field values across byte orders and copies the right rows from strided views. |
 | [python-quantities #275](https://github.com/python-quantities/python-quantities/pull/275) | Corrected a **1,000×** conversion error. One pond is a gram-force, or 0.00980665 N. |
 | [netCDF4-Python #1503](https://github.com/Unidata/netcdf4-python/pull/1503) | Kept numeric attributes intact when writing arrays with a different byte order from the host. [Released in 1.7.5](https://github.com/Unidata/netcdf4-python/blob/v1.7.5rel/Changelog#L7) |
@@ -42,12 +43,15 @@ The linked patches, test cases and examples show how to check the results.
 
 我在墨尔本大学攻读**商学学士**和**信息技术硕士**学位。
 
-我喜欢用尽可能小的例子，找出程序在什么情况下会悄悄算错。六个开源项目合并了我提交的修复，每项都附有回归测试。
+我喜欢用尽可能小的例子，找出程序在什么情况下会悄悄算错。
+
+截至 2026 年 12 月 26 日，我有 [**145 个 PR**](https://github.com/search?q=is%3Apublic+is%3Apr+author%3Aloaff123+is%3Amerged+-user%3Aloaff123&type=pullrequests) 已被合并，涉及 **80 个公开仓库**，不含我自己名下的仓库。
 
 ### 开源贡献
 
 在 [NetworKit #1533](https://github.com/networkit/networkit/pull/1533) 的例子里，导入稀疏矩阵后，三条边都在，权重却从 0.25、0.50、0.75 全变成了零。原因是程序把权重也转成了行索引用的整数类型。我修正了类型转换，并为两条导入路径补上了测试。
 
+- [pyecharts #2494](https://github.com/pyecharts/pyecharts/pull/2494) 修复了箱线图中缺失分组多占一行、导致后面的箱体与横轴标签错位的问题。
 - [PyTables #1355](https://github.com/PyTables/PyTables/pull/1355) 修复了追加结构化数组时因字节序不同而改变字段值、切片取错行的问题。
 - [python-quantities #275](https://github.com/python-quantities/python-quantities/pull/275) 修正了相差 1,000 倍的力单位换算。1 pond 是 1 克力，等于 0.00980665 牛顿。
 - [netCDF4-Python #1503](https://github.com/Unidata/netcdf4-python/pull/1503) 修复了写入字节序与主机不同的数组时，数值属性失真的问题。
